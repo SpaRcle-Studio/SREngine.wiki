@@ -1,1 +1,1 @@
-always initialize
+* Always initialize
