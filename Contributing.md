@@ -1,0 +1,14 @@
+# Contributing Rules
+## Commits
+When you are making a commit you should specify scope of the commit using () and indicate CI build with one of the following lines:
+#SR_CI_NONE - nothing to build  
+#SR_CI_DEBUG - only debug build  
+#SR_CI_RELEASE - only release build  
+#SR_CI_ALL - debug + release builds
+
+Example:  
+(Audio) Implemented doppler effect.  
+#SR_CI_DEBUG
+
+# Coding Guidelines
+* Always initialize
