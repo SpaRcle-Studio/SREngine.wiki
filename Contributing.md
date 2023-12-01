@@ -12,3 +12,5 @@ Example:
 
 # Coding Guidelines
 * Always initialize
+* No size_t
+* Macros must not end with ;
