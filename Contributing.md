@@ -1,15 +1,17 @@
 # Contributing Rules
 ## Commits
-* When you are making a commit you should specify scope of the commit using () and indicate CI build with one of the following lines:
-#SR_CI_NONE - nothing to build  
-#SR_CI_DEBUG - only debug build  
-#SR_CI_RELEASE - only release build  
-#SR_CI_ALL - debug + release builds
-Example:  
-(Audio) Implemented doppler effect.  
-#SR_CI_DEBUG
-* Also you can close an issue with #SR_CLOSE(issue-number, issue-number2 ... issue-numberN)
+* When you are making a commit you should specify the scope in the title using (*scope*):
 
+    Example: ```(Audio) Implemented Doppler effect.```
+* In the commit description you can use several macros:  
+```#SR_CI_NONE``` - nothing to build.  
+```#SR_CI_DEBUG``` - only debug build.  
+```#SR_CI_RELEASE``` - only release build.  
+```#SR_CI_ALL``` - both debug + release builds.  
+```#SR_CLOSE(issue-number, ...)``` - close the issue(s) on successful build.  
+```#SR_CI_LINUX``` - activate only Linux workflow.  
+```#SR_CI_WINDOWS``` - activate only Windows workflow.  
+  
 
 # Coding Guidelines
 * Always initialize
